@@ -1,0 +1,9 @@
+{
+  "source": "data/D1.csv",
+  "seed": 42,
+  "development_count": 70,
+  "held_back_count": 30,
+  "text_column": "Complaint description",
+  "narrative_source": "Derived from CFPB fields",
+  "real_narrative_evaluation": false
+}

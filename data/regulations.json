@@ -1,0 +1,912 @@
+[
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(a)",
+        "content": "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(i)",
+        "content": "(i) An unauthorized electronic fund transfer;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(ii)",
+        "content": "(ii) An incorrect electronic fund transfer to or from the consumer's account;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(iii)",
+        "content": "(iii) The omission of an electronic fund transfer from a periodic statement;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(iv)",
+        "content": "(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(v)",
+        "content": "(v) The consumer's receipt of an incorrect amount of money from an electronic terminal;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vi)",
+        "content": "(vi) An electronic fund transfer not identified in accordance with § 1005.9 or § 1005.10(a); or",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vii)",
+        "content": "(vii) The consumer's request for documentation required by § 1005.9 or § 1005.10(a) or for additional information or clarification concerning an electronic fund transfer, including a request the consumer makes to determine whether an error exists under paragraphs (a)(1)(i) through (vi) of this section.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vii)(2)",
+        "content": "(2) Types of inquiries not covered. The term “error” does not include:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vii)(2)(i)",
+        "content": "(i) A routine inquiry about the consumer's account balance;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vii)(2)(ii)",
+        "content": "(ii) A request for information for tax or other recordkeeping purposes; or",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(vii)(2)(iii)",
+        "content": "(iii) A request for duplicate copies of documentation.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(b)",
+        "content": "(b) Notice of error from consumer—(1) Timing; contents. A financial institution shall comply with the requirements of this section with respect to any oral or written notice of error from the consumer that:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(i)",
+        "content": "(i) Is received by the institution no later than 60 days after the institution sends the periodic statement or provides the passbook documentation, required by § 1005.9, on which the alleged error is first reflected;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(ii)",
+        "content": "(ii) Enables the institution to identify the consumer's name and account number; and",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(iii)",
+        "content": "(iii) Indicates why the consumer believes an error exists and includes to the extent possible the type, date, and amount of the error, except for requests described in paragraph (a)(1)(vii) of this section.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(iii)(2)",
+        "content": "(2) Written confirmation. A financial institution may require the consumer to give written confirmation of an error within 10 business days of an oral notice. An institution that requires written confirmation shall inform the consumer of the requirement and provide the address where confirmation must be sent when the consumer gives the oral notification.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(iii)(3)",
+        "content": "(3) Request for documentation or clarifications. When a notice of error is based on documentation or clarification that the consumer requested under paragraph (a)(1)(vii) of this section, the consumer's notice of error is timely if received by the financial institution no later than 60 days after the institution sends the information requested.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)",
+        "content": "(c) Time limits and extent of investigation—(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)",
+        "content": "(2) Forty-five day period. If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution does the following:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(i)",
+        "content": "(i) Provisionally credits the consumer's account in the amount of the alleged error (including interest where applicable) within 10 business days of receiving the error notice. If the financial institution has a reasonable basis for believing that an unauthorized electronic fund transfer has occurred and the institution has satisfied the requirements of § 1005.6(a), the institution may withhold a maximum of $50 from the amount credited. An institution need not provisionally credit the consumer's account if:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(i)(A)",
+        "content": "(A) The institution requires but does not receive written confirmation within 10 business days of an oral notice of error; or",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(i)(B)",
+        "content": "(B) The alleged error involves an account that is subject to Regulation T of the Board of Governors of the Federal Reserve System (Securities Credit by Brokers and Dealers, 12 CFR part 220).",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(ii)",
+        "content": "(ii) Informs the consumer, within two business days after the provisional crediting, of the amount and date of the provisional crediting and gives the consumer full use of the funds during the investigation;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(iii)",
+        "content": "(iii) Corrects the error, if any, within one business day after determining that an error occurred; and",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(2)(iv)",
+        "content": "(iv) Reports the results to the consumer within three business days after completing its investigation (including, if applicable, notice that a provisional credit has been made final).",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)",
+        "content": "(3) Extension of time periods. The time periods in paragraphs (c)(1) and (c)(2) of this section are extended as follows:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)(i)",
+        "content": "(i) The applicable time is 20 business days in place of 10 business days under paragraphs (c)(1) and (2) of this section if the notice of error involves an electronic fund transfer to or from the account within 30 days after the first deposit to the account was made.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)(ii)",
+        "content": "(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)(ii)(A)",
+        "content": "(A) Was not initiated within a state;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)(ii)(B)",
+        "content": "(B) Resulted from a point-of-sale debit card transaction; or",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(3)(ii)(C)",
+        "content": "(C) Occurred within 30 days after the first deposit to the account was made.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(4)",
+        "content": "(4) Investigation. With the exception of transfers covered by § 1005.14 of this part, a financial institution's review of its own records regarding an alleged error satisfies the requirements of this section if:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(4)(i)",
+        "content": "(i) The alleged error concerns a transfer to or from a third party; and",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(c)(4)(ii)",
+        "content": "(ii) There is no agreement between the institution and the third party for the type of electronic fund transfer involved.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(d)",
+        "content": "(d) Procedures if financial institution determines no error or different error occurred. In addition to following the procedures specified in paragraph (c) of this section, the financial institution shall follow the procedures set forth in this paragraph (d) if it determines that no error occurred or that an error occurred in a manner or amount different from that described by the consumer:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(d)(1)",
+        "content": "(1) Written explanation. The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination. Upon request, the institution shall promptly provide copies of the documents.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(d)(2)",
+        "content": "(2) Debiting provisional credit. Upon debiting a provisionally credited amount, the financial institution shall:",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(d)(2)(i)",
+        "content": "(i) Notify the consumer of the date and amount of the debiting;",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(d)(2)(ii)",
+        "content": "(ii) Notify the consumer that the institution will honor checks, drafts, or similar instruments payable to third parties and preauthorized transfers from the consumer's account (without charge to the consumer as a result of an overdraft) for five business days after the notification. The institution shall honor items as specified in the notice, but need honor only items that it would have paid if the provisionally credited funds had not been debited.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation E",
+        "section": "1005.11",
+        "heading": "§ 1005.11 Procedures for resolving errors.",
+        "paragraph_id": "1005.11(e)",
+        "content": "(e) Reassertion of error. A financial institution that has fully complied with the error resolution requirements has no further responsibilities under this section should the consumer later reassert the same error, except in the case of an error asserted by the consumer following receipt of information provided under paragraph (a)(1)(vii) of this section.",
+        "applicable_products": [
+            "Checking or savings account",
+            "Money transfer, virtual currency, or money service"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)",
+        "content": "(a) Definition of billing error. For purposes of this section, the term billing error means:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(1)",
+        "content": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(2)",
+        "content": "(2) A reflection on or with a periodic statement of an extension of credit that is not identified in accordance with the requirements of §§ 1026.7(a)(2) or (b)(2), as applicable, and 1026.8.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(3)",
+        "content": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(4)",
+        "content": "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(5)",
+        "content": "(5) A reflection on a periodic statement of a computational or similar error of an accounting nature that is made by the creditor.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(6)",
+        "content": "(6) A reflection on a periodic statement of an extension of credit for which the consumer requests additional clarification, including documentary evidence.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(a)(7)",
+        "content": "(7) The creditor's failure to mail or deliver a periodic statement to the consumer's last known address if that address was received by the creditor, in writing, at least 20 days before the end of the billing cycle for which the statement was required.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(b)",
+        "content": "(b) Billing error notice. A billing error notice is a written notice from a consumer that:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(b)(1)",
+        "content": "(1) Is received by a creditor at the address disclosed under § 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(b)(2)",
+        "content": "(2) Enables the creditor to identify the consumer's name and account number; and",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(b)(3)",
+        "content": "(3) To the extent possible, indicates the consumer's belief and the reasons for the belief that a billing error exists, and the type, date, and amount of the error.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(c)",
+        "content": "(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(c)(2)",
+        "content": "(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(d)",
+        "content": "(d) Rules pending resolution. Until a billing error is resolved under paragraph (e) or (f) of this section, the following rules apply:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(d)(1)",
+        "content": "(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(d)(2)",
+        "content": "(2) Adverse credit reports prohibited. The creditor or its agent shall not (directly or indirectly) make or threaten to make an adverse report to any person about the consumer's credit standing, or report that an amount or account is delinquent, because the consumer failed to pay the disputed amount or related finance or other charges.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(d)(3)",
+        "content": "(3) Acceleration of debt and restriction of account prohibited. A creditor shall not accelerate any part of the consumer's indebtedness or restrict or close a consumer's account solely because the consumer has exercised in good faith rights provided by this section. A creditor may be subject to the forfeiture penalty under 15 U.S.C. 1666(e) for failure to comply with any of the requirements of this section.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(d)(4)",
+        "content": "(4) Permitted creditor actions. A creditor is not prohibited from taking action to collect any undisputed portion of the item or bill; from deducting any disputed amount and related finance or other charges from the consumer's credit limit on the account; or from reflecting a disputed amount and related finance or other charges on a periodic statement, provided that the creditor indicates on or with the periodic statement that payment of any disputed amount and related finance or other charges is not required pending the creditor's compliance with this section.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(e)",
+        "content": "(e) Procedures if billing error occurred as asserted. If a creditor determines that a billing error occurred as asserted, it shall within the time limits in paragraph (c)(2) of this section:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(e)(1)",
+        "content": "(1) Correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable; and",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(e)(2)",
+        "content": "(2) Mail or deliver a correction notice to the consumer.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(f)",
+        "content": "(f) Procedures if different billing error or no billing error occurred. If, after conducting a reasonable investigation, a creditor determines that no billing error occurred or that a different billing error occurred from that asserted, the creditor shall within the time limits in paragraph (c)(2) of this section:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(f)(1)",
+        "content": "(1) Mail or deliver to the consumer an explanation that sets forth the reasons for the creditor's belief that the billing error alleged by the consumer is incorrect in whole or in part;",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(f)(2)",
+        "content": "(2) Furnish copies of documentary evidence of the consumer's indebtedness, if the consumer so requests; and",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(f)(3)",
+        "content": "(3) If a different billing error occurred, correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)",
+        "content": "(g) Creditor's rights and duties after resolution. If a creditor, after complying with all of the requirements of this section, determines that a consumer owes all or part of the disputed amount and related finance or other charges, the creditor:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(1)",
+        "content": "(1) Shall promptly notify the consumer in writing of the time when payment is due and the portion of the disputed amount and related finance or other charges that the consumer still owes;",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(2)",
+        "content": "(2) Shall allow any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable, during which the consumer can pay the amount due under paragraph (g)(1) of this section without incurring additional finance or other charges;",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(3)",
+        "content": "(3) May report an account or amount as delinquent because the amount due under paragraph (g)(1) of this section remains unpaid after the creditor has allowed any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable or 10 days (whichever is longer) during which the consumer can pay the amount; but",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(4)",
+        "content": "(4) May not report that an amount or account is delinquent because the amount due under paragraph (g)(1) of the section remains unpaid, if the creditor receives (within the time allowed for payment in paragraph (g)(3) of this section) further written notice from the consumer that any portion of the billing error is still in dispute, unless the creditor also:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(4)(i)",
+        "content": "(i) Promptly reports that the amount or account is in dispute;",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(4)(ii)",
+        "content": "(ii) Mails or delivers to the consumer (at the same time the report is made) a written notice of the name and address of each person to whom the creditor makes a report; and",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(g)(4)(iii)",
+        "content": "(iii) Promptly reports any subsequent resolution of the reported delinquency to all persons to whom the creditor has made a report.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(h)",
+        "content": "(h) Reassertion of billing error. A creditor that has fully complied with the requirements of this section has no further responsibilities under this section (other than as provided in paragraph (g)(4) of this section) if a consumer reasserts substantially the same billing error.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(i)",
+        "content": "(i) Relation to Electronic Fund Transfer Act and Regulation E. A creditor shall comply with the requirements of Regulation E, 12 CFR 1005.11, and 1005.18(e) as applicable, governing error resolution rather than those of paragraphs (a), (b), (c), (e), (f), and (h) of this section if:",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(i)(1)",
+        "content": "(1) Except with respect to a prepaid account as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs under an agreement between the consumer and a financial institution to extend credit when the consumer's account is overdrawn or to maintain a specified minimum balance in the consumer's account; or",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    },
+    {
+        "regulation": "Regulation Z",
+        "section": "1026.13",
+        "heading": "§ 1026.13 Billing error resolution.",
+        "paragraph_id": "1026.13(i)(2)",
+        "content": "(2) With regard to a covered separate credit feature and an asset feature of a prepaid account where both are accessible by a hybrid prepaid-credit card as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs when the hybrid prepaid-credit card accesses both funds in the asset feature of the prepaid account and a credit extension from the credit feature with respect to a particular transaction.",
+        "applicable_products": [
+            "Credit card"
+        ],
+        "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13"
+    }
+]

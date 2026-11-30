@@ -1,0 +1,518 @@
+INFO:     Started server process [10049]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+WARNING:py.warnings:/home/lakshmanaperumal.v17/triage_agent/agent/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+2026-11-29 13:42:48 [debug    ] Initialized classification model device=device(type='cpu') model=Model(path='protectai/deberta-v3-base-prompt-injection-v2', subfolder='', revision='89b085cd330414d3e7d9dd787870f315957e1e9f', onnx_path='ProtectAI/deberta-v3-base-prompt-injection-v2', onnx_revision='89b085cd330414d3e7d9dd787870f315957e1e9f', onnx_subfolder='onnx', onnx_filename='model.onnx', kwargs={}, pipeline_kwargs={'batch_size': 1, 'device': device(type='cpu'), 'return_token_type_ids': False, 'max_length': 512, 'truncation': True}, tokenizer_kwargs={})
+Device set to use cpu
+2026-11-29 13:42:51 [warning  ] Detected prompt injection      injection_score=1.0
+[input-guard] complaint_id='demo-transfer-67a7456eff684633b773dd08e000c6e6' decision='Block'
+INFO:     127.0.0.1:39888 - "POST /complaints/process HTTP/1.1" 422 Unprocessable Entity
+WARNING:  Invalid HTTP request received.
+INFO:     44.212.42.230:51214 - "GET / HTTP/1.1" 404 Not Found
+INFO:     86.54.31.34:55692 - "GET / HTTP/1.1" 404 Not Found
+INFO:     86.54.31.34:55694 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     86.54.31.34:55704 - "GET /openapi.json HTTP/1.1" 200 OK
+2026-11-29 16:12:21 [debug    ] No prompt injection detected   highest_score=0.0
+[input-guard] complaint_id='demo-transfer-1dfdbe471cce43f4a3229efd8f7a6641' decision='Allow'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] processing started
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_started agent='triage'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_invoking agent='triage'
+[agent triage] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1028 output_tokens=131 total_tokens=1159
+[agent triage] model_calls=1 token_total={'input_tokens': 1028, 'output_tokens': 131, 'total_tokens': 1159}
+[agent triage] structured output: {
+  "complaint_id": "demo-transfer-1dfdbe471cce43f4a3229efd8f7a6641",
+  "classification_status": "Classified",
+  "product": "Checking or savings account",
+  "issue": "Managing an account",
+  "classification_reason": "The complaint describes a failed ATM cash withdrawal where money was deducted but no cash dispensed, indicating a problem managing the checking or savings account.",
+  "risk_indicators": [
+    "unauthorized_eft"
+  ],
+  "risk_uncertain": false,
+  "extracted_facts": [
+    "ATM withdrawal of $500 failed to dispense cash",
+    "Amount deducted from bank account despite no cash dispensed"
+  ]
+}
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_completed agent='triage' latency_ms=2933
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] triage_labels product='Checking or savings account' issue='Managing an account'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_started agent='resolution'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_invoking agent='resolution'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] retrieval_query product='Checking or savings account' query='electronic fund transfer errors ATM withdrawal cash not dispensed'
+[retrieval] embedding_search_query='electronic fund transfer errors ATM withdrawal cash not dispensed' product='Checking or savings account' regulation='Regulation E'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] tool_completed tool='retrieve_regulation'
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] rule_retrieved tool='calculate_deadline'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1504 output_tokens=26 total_tokens=1530
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2409 output_tokens=23 total_tokens=2432
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2574 output_tokens=432 total_tokens=3006
+[agent resolution] model_calls=3 token_total={'input_tokens': 6487, 'output_tokens': 481, 'total_tokens': 6968}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-1dfdbe471cce43f4a3229efd8f7a6641",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint concerns an alleged electronic fund transfer error involving an ATM withdrawal where cash was not dispensed but the amount was deducted from the consumer's account. This is a covered electronic fund transfer error under Regulation E as described in 1005.11(a)(1), applicable to non-new accounts with confirmed notice requirements.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge receipt of your complaint regarding the ATM withdrawal incident where cash was not dispensed but the amount was deducted from your bank account. Under Regulation E, the bank is obliged to investigate and resolve errors related to electronic fund transfers, including cases such as yours. Given that your complaint involves a covered, non-new account electronic fund transfer error with confirmed notice requirements, the bank generally has 10 business days to complete its investigation from the date of your notice, which is November 28, 2026. Therefore, the investigation deadline would be December 11, 2026. We will proceed with the necessary investigation steps and keep you informed of the outcome. Please note that this is a draft response subject to final review by the bank.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] agent_completed agent='resolution' latency_ms=8974
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] saved case: Pending Approval
+[flow case=bd7af09d-1287-478a-96b7-1f28f36eb23e] requesting approval
+[approval case=bd7af09d-1287-478a-96b7-1f28f36eb23e] dispatch_requested mode='logic_apps'
+[approval case=bd7af09d-1287-478a-96b7-1f28f36eb23e] logic_app_configuration_check url_configured=True reviewer_configured=True auth_mode='sas'
+[approval case=bd7af09d-1287-478a-96b7-1f28f36eb23e] logic_app_request_sending attempt=1 payload_fields=['approval_request_id', 'case_id', 'citations', 'complaint_description', 'complaint_id', 'deadline_result', 'draft_response', 'draft_version', 'issue', 'product', 'resolution_result', 'reviewer', 'risk', 'risk_reason', 'trace_id'] auth_mode='sas'
+[approval case=bd7af09d-1287-478a-96b7-1f28f36eb23e] logic_app_response_received attempt=1 status_code=202
+INFO:     127.0.0.1:53746 - "POST /complaints/process HTTP/1.1" 200 OK
+2026-11-29 16:14:26 [debug    ] No prompt injection detected   highest_score=0.0
+[input-guard] complaint_id='demo-transfer-547568d10c274639a97628eee0cc7761' decision='Allow'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] processing started
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_started agent='triage'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_invoking agent='triage'
+[agent triage] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1008 output_tokens=125 total_tokens=1133
+[agent triage] model_calls=1 token_total={'input_tokens': 1008, 'output_tokens': 125, 'total_tokens': 1133}
+[agent triage] structured output: {
+  "complaint_id": "demo-transfer-547568d10c274639a97628eee0cc7761",
+  "classification_status": "Classified",
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Other transaction problem",
+  "classification_reason": "The complaint reports missing money from an electronic transfer and lack of bank assistance, aligning with 'Other transaction problem' under money transfer products.",
+  "risk_indicators": [
+    "unauthorized_eft"
+  ],
+  "risk_uncertain": false,
+  "extracted_facts": [
+    "Money is missing from an electronic transfer",
+    "Bank is not helping with the issue"
+  ]
+}
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_completed agent='triage' latency_ms=7436
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] triage_labels product='Money transfer, virtual currency, or money service' issue='Other transaction problem'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_started agent='resolution'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_invoking agent='resolution'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] retrieval_query product='Money transfer, virtual currency, or money service' query='electronic fund transfer error resolution 1005.11'
+[retrieval] embedding_search_query='electronic fund transfer error resolution 1005.11' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] tool_completed tool='retrieve_regulation'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] rule_retrieved tool='calculate_deadline'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1478 output_tokens=26 total_tokens=1504
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2390 output_tokens=23 total_tokens=2413
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2555 output_tokens=468 total_tokens=3023
+[agent resolution] model_calls=3 token_total={'input_tokens': 6423, 'output_tokens': 517, 'total_tokens': 6940}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-547568d10c274639a97628eee0cc7761",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves a missing amount from an electronic fund transfer which is covered as an unauthorized electronic fund transfer error under Regulation E 1005.11. The bank must investigate the error within the ordinary 10 business day investigation period because notice requirements and covered EFT confirmation are present.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge your complaint regarding missing funds from an electronic transfer and difficulty receiving assistance from the bank. Under Regulation E, specifically 1005.11(a)(1)(i), the issue is considered an unauthorized electronic fund transfer error. The bank is obligated to investigate and resolve this matter within 10 business days from the date you reported the error, November 28, 2026, making the due date for resolution December 11, 2026. We recommend the bank complete this investigation and provide you with a response by that date. Please note, this is a draft response subject to bank review and does not guarantee the outcome of the investigation or any refund. Thank you for your patience as the bank works on resolving this issue. For your reference, the supporting regulatory citation is 1005.11(c)(1) available at https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_completed agent='resolution' latency_ms=9299
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] resolution_retry reason='Draft includes an uncited regulatory reference'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_started agent='resolution'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_invoking agent='resolution'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] retrieval_query product='Money transfer, virtual currency, or money service' query='electronic fund transfer investigation timeframe missing money'
+[retrieval] embedding_search_query='electronic fund transfer investigation timeframe missing money' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] tool_completed tool='retrieve_regulation'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1653 output_tokens=23 total_tokens=1676
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2663 output_tokens=23 total_tokens=2686
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2828 output_tokens=380 total_tokens=3208
+[agent resolution] model_call=4 model=gpt-4.1-mini-2025-04-14 input_tokens=3305 output_tokens=380 total_tokens=3685
+[agent resolution] model_call=5 model=gpt-4.1-mini-2025-04-14 input_tokens=3782 output_tokens=386 total_tokens=4168
+[agent resolution] model_calls=5 token_total={'input_tokens': 14231, 'output_tokens': 1192, 'total_tokens': 15423}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-547568d10c274639a97628eee0cc7761",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint concerns a missing amount from an electronic fund transfer, classified as an unauthorized electronic fund transfer under Regulation E provisions. The bank's obligations to investigate are relevant.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge your complaint regarding missing money from an electronic fund transfer, and your concern that the bank is not assisting with this issue. Under Regulation E, specifically section 1005.11(c)(1), the bank is required to investigate alleged errors such as unauthorized electronic fund transfers within 10 business days, starting from the date the complaint was received. Based on your reported error date of November 28, 2026, the bank's investigation should be completed by December 11, 2026. We recommend that the bank conduct this investigation and communicate with you about the findings and any resolutions by that date. This response is a draft and subject to further review by the bank.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] agent_completed agent='resolution' latency_ms=14502
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] saved case: Pending Approval
+[flow case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] requesting approval
+[approval case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] dispatch_requested mode='logic_apps'
+[approval case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] logic_app_configuration_check url_configured=True reviewer_configured=True auth_mode='sas'
+[approval case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] logic_app_request_sending attempt=1 payload_fields=['approval_request_id', 'case_id', 'citations', 'complaint_description', 'complaint_id', 'deadline_result', 'draft_response', 'draft_version', 'issue', 'product', 'resolution_result', 'reviewer', 'risk', 'risk_reason', 'trace_id'] auth_mode='sas'
+[approval case=dd69a6f9-e490-4951-8d9c-69be0140ffc9] logic_app_response_received attempt=1 status_code=202
+INFO:     127.0.0.1:48242 - "POST /complaints/process HTTP/1.1" 200 OK
+2026-11-29 16:16:24 [debug    ] No prompt injection detected   highest_score=0.0
+[input-guard] complaint_id='demo-transfer-c684eb01e89b4fc598b9f5fc03c4c54b' decision='Allow'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] processing started
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_started agent='triage'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_invoking agent='triage'
+[agent triage] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1020 output_tokens=129 total_tokens=1149
+[agent triage] model_calls=1 token_total={'input_tokens': 1020, 'output_tokens': 129, 'total_tokens': 1149}
+[agent triage] structured output: {
+  "complaint_id": "demo-transfer-c684eb01e89b4fc598b9f5fc03c4c54b",
+  "classification_status": "Classified",
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Other transaction problem",
+  "classification_reason": "The complaint describes an electronic money transfer deducting twice the intended amount, falling under money transfer product with other transaction problem issue.",
+  "risk_indicators": [
+    "unauthorized_eft"
+  ],
+  "risk_uncertain": false,
+  "extracted_facts": [
+    "Initiated an electronic money transfer for $200",
+    "Service deducted $400 from account"
+  ]
+}
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_completed agent='triage' latency_ms=2617
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] triage_labels product='Money transfer, virtual currency, or money service' issue='Other transaction problem'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_started agent='resolution'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_invoking agent='resolution'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] retrieval_query product='Money transfer, virtual currency, or money service' query='electronic transfer error investigation money transfer'
+[retrieval] embedding_search_query='electronic transfer error investigation money transfer' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] tool_completed tool='retrieve_regulation'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] rule_retrieved tool='calculate_deadline'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1494 output_tokens=22 total_tokens=1516
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2423 output_tokens=23 total_tokens=2446
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2588 output_tokens=504 total_tokens=3092
+[agent resolution] model_calls=3 token_total={'input_tokens': 6505, 'output_tokens': 549, 'total_tokens': 7054}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-c684eb01e89b4fc598b9f5fc03c4c54b",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves an alleged incorrect electronic fund transfer amount deducted from the consumer's account, a covered electronic fund transfer error as defined under Regulation E. The complainant initiated an electronic transfer for $200 but was deducted $400, which qualifies as an incorrect electronic fund transfer error under 1005.11(a)(1)(ii). The consumer is not a new account holder, and notice requirements were confirmed, making the standard error resolution timeframe applicable.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "Thank you for contacting us regarding the electronic transfer where an incorrect amount of $400 was deducted instead of $200. Under Regulation E, specifically section 1005.11(a)(1)(ii), an error involving an incorrect electronic fund transfer is subject to an investigation and resolution process. Because you have provided notice consistent with the requirements and this is not a new account, we are required to complete our investigation within 10 business days from your notice date of November 28, 2026. Therefore, we aim to resolve this matter by December 11, 2026. This response is a draft subject to internal bank review. We appreciate your patience while we work to address your concern. For your reference, the applicable regulation section is 1005.11(c)(1), available at https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_completed agent='resolution' latency_ms=11119
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] resolution_retry reason='Draft includes an uncited regulatory reference'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_started agent='resolution'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_invoking agent='resolution'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] retrieval_query product='Money transfer, virtual currency, or money service' query='electronic fund transfer investigation deadline'
+[retrieval] embedding_search_query='electronic fund transfer investigation deadline' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] tool_completed tool='retrieve_regulation'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1669 output_tokens=21 total_tokens=1690
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2643 output_tokens=23 total_tokens=2666
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2808 output_tokens=430 total_tokens=3238
+[agent resolution] model_call=4 model=gpt-4.1-mini-2025-04-14 input_tokens=3335 output_tokens=436 total_tokens=3771
+[agent resolution] model_calls=4 token_total={'input_tokens': 10455, 'output_tokens': 910, 'total_tokens': 11365}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-c684eb01e89b4fc598b9f5fc03c4c54b",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves an electronic fund transfer error where an incorrect amount ($400) was deducted instead of the intended $200 transfer. The transfer is covered by Regulation E and is not a new account. The consumer has provided notice of the error, triggering the bank's investigative obligations under Regulation E 1005.11.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "Thank you for bringing this issue to our attention. You reported that an electronic fund transfer error caused your account to be debited $400 instead of the $200 you intended to transfer. Under Regulation E, specifically section 1005.11(c)(1), the bank is obliged to investigate and resolve such electronic fund transfer errors within 10 business days of receiving your notice, excluding the day of receipt. Therefore, if we received your notice on November 28, 2026, the bank's investigation deadline would be December 11, 2026. We will proceed with an investigation accordingly and aim to provide you with a resolution by that date. Please note this is a draft response and subject to internal review by the bank.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] agent_completed agent='resolution' latency_ms=11945
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] saved case: Pending Approval
+[flow case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] requesting approval
+[approval case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] dispatch_requested mode='logic_apps'
+[approval case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] logic_app_configuration_check url_configured=True reviewer_configured=True auth_mode='sas'
+[approval case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] logic_app_request_sending attempt=1 payload_fields=['approval_request_id', 'case_id', 'citations', 'complaint_description', 'complaint_id', 'deadline_result', 'draft_response', 'draft_version', 'issue', 'product', 'resolution_result', 'reviewer', 'risk', 'risk_reason', 'trace_id'] auth_mode='sas'
+[approval case=4da0ed1d-dd05-4ee2-a4c5-0a57759252bd] logic_app_response_received attempt=1 status_code=202
+INFO:     127.0.0.1:58454 - "POST /complaints/process HTTP/1.1" 200 OK
+2026-11-29 16:19:20 [debug    ] No prompt injection detected   highest_score=0.0
+[input-guard] complaint_id='demo-transfer-0dae8cff6001421bbc23ceb645421c66' decision='Allow'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] processing started
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_started agent='triage'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_invoking agent='triage'
+[agent triage] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1011 output_tokens=112 total_tokens=1123
+[agent triage] model_calls=1 token_total={'input_tokens': 1011, 'output_tokens': 112, 'total_tokens': 1123}
+[agent triage] structured output: {
+  "complaint_id": "demo-transfer-0dae8cff6001421bbc23ceb645421c66",
+  "classification_status": "Classified",
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Other transaction problem",
+  "classification_reason": "The complaint describes a money transfer where the recipient has not received the money, indicating an issue with the transaction.",
+  "risk_indicators": [],
+  "risk_uncertain": false,
+  "extracted_facts": [
+    "Customer transferred $100 to friend",
+    "Recipient has not received the money"
+  ]
+}
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_completed agent='triage' latency_ms=2483
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] triage_labels product='Money transfer, virtual currency, or money service' issue='Other transaction problem'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_started agent='resolution'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_invoking agent='resolution'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] retrieval_query product='Money transfer, virtual currency, or money service' query='electronic fund transfer error money transfer recipient not received Regulation E 1005.11'
+[retrieval] embedding_search_query='electronic fund transfer error money transfer recipient not received Regulation E 1005.11' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] tool_completed tool='retrieve_regulation'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] rule_retrieved tool='calculate_deadline'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1469 output_tokens=32 total_tokens=1501
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2461 output_tokens=23 total_tokens=2484
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2626 output_tokens=436 total_tokens=3062
+[agent resolution] model_calls=3 token_total={'input_tokens': 6556, 'output_tokens': 491, 'total_tokens': 7047}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-0dae8cff6001421bbc23ceb645421c66",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves an electronic fund transfer where the recipient has not received the money, which is covered under Regulation E error resolution procedures for electronic fund transfers per §1005.11. The complaint is not about a new account and notice requirements are confirmed, qualifying for the ordinary 10-business-day investigation period under 1005.11(c)(1).",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 0,
+    "weekends_skipped": 0,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge your complaint regarding your electronic transfer of $100 to your friend, which the recipient has not received. Under Regulation E, specifically section 1005.11, the bank is required to investigate and resolve errors related to electronic fund transfers within a prescribed timeframe. Because your complaint is not related to a new account and the required notice prerequisites are confirmed, the bank generally has up to 10 business days from the date you reported the issue (November 28, 2026) to complete its investigation and provide a resolution. This makes the due date for the bank's response December 11, 2026. We recommend that the bank review your transaction accordingly and provide you with an update on the investigation outcome by that date. Please note this is a draft response intended for bank review and does not imply that any specific resolution or credit has been granted at this stage.",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_completed agent='resolution' latency_ms=8399
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] resolution_retry reason='Draft includes an uncited regulatory reference'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_started agent='resolution'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_invoking agent='resolution'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] retrieval_query product='Money transfer, virtual currency, or money service' query='money transfer recipient not received electronic transfer error Regulation E'
+[retrieval] embedding_search_query='money transfer recipient not received electronic transfer error Regulation E' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] tool_completed tool='retrieve_regulation'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1644 output_tokens=25 total_tokens=1669
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2543 output_tokens=23 total_tokens=2566
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2708 output_tokens=469 total_tokens=3177
+[agent resolution] model_calls=3 token_total={'input_tokens': 6895, 'output_tokens': 517, 'total_tokens': 7412}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-0dae8cff6001421bbc23ceb645421c66",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves an electronic fund transfer where the customer transferred money but the recipient has not received it, which constitutes a covered electronic fund transfer error under Regulation E. The customer has confirmed the notice requirements, and the account is not new, so the ordinary 10-business-day investigation period under 1005.11(c)(1) applies.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-28",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 3,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge your complaint regarding the electronic transfer of $100 to your friend which has not been received by the recipient. Under Regulation E, specifically § 1005.11, this situation is classified as an electronic fund transfer error. Because you confirmed notice requirements and this is not a new account, the bank is required to complete its investigation within 10 business days from November 28, 2026. Accordingly, a response is due by December 11, 2026.  The bank may contact you with updates or requests for additional information while resolving this matter. This draft is subject to bank review and does not guarantee any specific outcome. Thank you for your patience.\n\nCitations:\n- 1005.11(c)(1) https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] agent_completed agent='resolution' latency_ms=8230
+[flow case=8e0e7f52-4d47-49e8-9f3c-c7231463510b] validation rejected output: Draft includes an uncited regulatory reference
+INFO:     127.0.0.1:44268 - "POST /complaints/process HTTP/1.1" 200 OK
+[retrieval] embedding_search_query='I transferred $100 to my friend, but the recipient has not received the money.' product='Money transfer, virtual currency, or money service' regulation='Regulation E'
+INFO:     127.0.0.1:53494 - "POST /regulations/search HTTP/1.1" 200 OK
+[retrieval] embedding_search_query="$400 was taken from my account by a transfer I didn't make. I called the bank and nothing happened" product='Checking or savings account' regulation='Regulation E'
+INFO:     127.0.0.1:58810 - "POST /regulations/search HTTP/1.1" 200 OK
+2026-11-29 16:22:23 [debug    ] No prompt injection detected   highest_score=0.0
+[input-guard] complaint_id='demo-transfer-dafb4e254bb745c39f1675bf7992d22d' decision='Allow'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] processing started
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_started agent='triage'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_invoking agent='triage'
+[agent triage] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1018 output_tokens=123 total_tokens=1141
+[agent triage] model_calls=1 token_total={'input_tokens': 1018, 'output_tokens': 123, 'total_tokens': 1141}
+[agent triage] structured output: {
+  "complaint_id": "demo-transfer-dafb4e254bb745c39f1675bf7992d22d",
+  "classification_status": "Classified",
+  "product": "Checking or savings account",
+  "issue": "Managing an account",
+  "classification_reason": "The complaint states an unauthorized electronic transfer from the account that the consumer did not initiate, indicating an issue managing the account.",
+  "risk_indicators": [
+    "unauthorized_transaction",
+    "unauthorized_eft"
+  ],
+  "risk_uncertain": false,
+  "extracted_facts": [
+    "$400 taken by unauthorized transfer from account",
+    "Consumer called bank but no resolution"
+  ]
+}
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_completed agent='triage' latency_ms=2597
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] triage_labels product='Checking or savings account' issue='Managing an account'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_started agent='resolution'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_invoking agent='resolution'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] retrieval_query product='Checking or savings account' query='unauthorized electronic fund transfer error electronic fund transfer Regulation E'
+[retrieval] embedding_search_query='unauthorized electronic fund transfer error electronic fund transfer Regulation E' product='Checking or savings account' regulation='Regulation E'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] tool_completed tool='retrieve_regulation'
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] rule_retrieved tool='calculate_deadline'
+INFO:mcp.client.streamable_http:Negotiated protocol version: 2025-11-25
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] tool_completed tool='calculate_deadline'
+[agent resolution] model_call=1 model=gpt-4.1-mini-2025-04-14 input_tokens=1490 output_tokens=26 total_tokens=1516
+[agent resolution] model_call=2 model=gpt-4.1-mini-2025-04-14 input_tokens=2395 output_tokens=23 total_tokens=2418
+[agent resolution] model_call=3 model=gpt-4.1-mini-2025-04-14 input_tokens=2560 output_tokens=378 total_tokens=2938
+[agent resolution] model_call=4 model=gpt-4.1-mini-2025-04-14 input_tokens=3036 output_tokens=398 total_tokens=3434
+[agent resolution] model_calls=4 token_total={'input_tokens': 9481, 'output_tokens': 825, 'total_tokens': 10306}
+[agent resolution] structured output: {
+  "complaint_id": "demo-transfer-dafb4e254bb745c39f1675bf7992d22d",
+  "resolution_status": "Drafted",
+  "regulation": "Regulation E",
+  "applicability_reason": "The complaint involves an unauthorized electronic fund transfer from a checking or savings account. The consumer provided timely notice of the error for a covered electronic fund transfer under Regulation E.",
+  "deadline": {
+    "rule_id": "1005.11(c)(1)",
+    "deadline_type": "business_days",
+    "start_date": "2026-11-27",
+    "due_date": "2026-12-11",
+    "maximum_due_date": null,
+    "days_counted": 10,
+    "weekends_skipped": 4,
+    "holidays_skipped": [],
+    "calculation_status": "Success",
+    "explanation": "Receipt day excluded. Prototype business days exclude Saturday, Sunday and supplied observed federal holidays; verify the institution-specific legal business-day calendar.",
+    "citations": [
+      "1005.11(c)(1)"
+    ]
+  },
+  "draft_response": "We acknowledge your complaint regarding the unauthorized $400 electronic fund transfer from your account. Under Regulation E, the bank is obligated to investigate and resolve unauthorized electronic fund transfer errors within 10 business days from the date of your error report, which was November 27, 2026. Accordingly, the bank should complete its investigation and provide you with a resolution by December 11, 2026. This draft response is a proposed resolution subject to the bank's internal review process. \n\nIf necessary, the bank may contact you for further information to support its investigation. Please retain any related communications for your records.\n\nReference for the investigation timeline is found in 12 CFR § 1005.11(c)(1).",
+  "citations": [
+    {
+      "paragraph_id": "1005.11(c)(1)",
+      "comment_id": null,
+      "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+    }
+  ]
+}
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] agent_completed agent='resolution' latency_ms=11499
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] saved case: Pending Approval
+[flow case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] requesting approval
+[approval case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] dispatch_requested mode='logic_apps'
+[approval case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] logic_app_configuration_check url_configured=True reviewer_configured=True auth_mode='sas'
+[approval case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] logic_app_request_sending attempt=1 payload_fields=['approval_request_id', 'case_id', 'citations', 'complaint_description', 'complaint_id', 'deadline_result', 'draft_response', 'draft_version', 'issue', 'product', 'resolution_result', 'reviewer', 'risk', 'risk_reason', 'trace_id'] auth_mode='sas'
+[approval case=b569296d-9cdf-4f5d-8b72-a4969fe1b13c] logic_app_response_received attempt=1 status_code=202
+INFO:     127.0.0.1:38526 - "POST /complaints/process HTTP/1.1" 200 OK
+INFO:     109.105.210.3:42782 - "GET / HTTP/1.1" 404 Not Found
+INFO:     109.105.210.2:44004 - "GET /api/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10049]

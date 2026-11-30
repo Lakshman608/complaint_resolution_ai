@@ -1,0 +1,437 @@
+{
+  "question_count": 10,
+  "retrieval_hits": 5,
+  "judge_deployment": "gpt-4.1-mini",
+  "results": [
+    {
+      "id": "q01",
+      "expected_paragraph_id": "1005.11(c)",
+      "expected_answer": "Generally determine whether an error occurred within 10 business days of receiving notice.",
+      "generated_answer": "A bank must complete its investigation of an electronic fund transfer error notice within 10 business days of receiving the error notice and provisionally credit the consumer's account within that time (unless extending the time as allowed). If more time is needed, the bank may extend the investigation period to 45 calendar days, or 90 days if the error involves certain types of electronic transfers (e.g., point-of-sale or foreign-initiated transfers), or 20 business days when the account is new (within 30 days of the first deposit) (Paragraphs 1005.11(c)(1), 1005.11(c)(2)(i), 1005.11(c)(3)(i), 1005.11(c)(3)(ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).",
+      "expected_retrieved": false,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks how soon a bank must investigate an electronic fund transfer error notice. The context provides multiple relevant paragraphs from 1005.11, including timelines for investigation and provisional crediting. The response states that the bank must complete its investigation within 10 business days and provisionally credit the consumer's account within that time, which aligns with paragraph 1005.11(c)(2)(i). It also correctly mentions extensions to 45 calendar days, 90 days for certain transfers, and 20 business days for new accounts, referencing the correct paragraphs (1005.11(c)(3)(ii), 1005.11(c)(3)(i)). The response is accurate, complete, and directly grounded in the provided context without adding unrelated information. Therefore, it fully and correctly answers the question based on the context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 2003,
+          "completion_tokens": 193,
+          "total_tokens": 2196,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"How soon must a bank investigate an electronic fund transfer error notice?\\\", \\\"response\\\": \\\"A bank must complete its investigation of an electronic fund transfer error notice within 10 business days of receiving the error notice and provisionally credit the consumer's account within that time (unless extending the time as allowed). If more time is needed, the bank may extend the investigation period to 45 calendar days, or 90 days if the error involves certain types of electronic transfers (e.g., point-of-sale or foreign-initiated transfers), or 20 business days when the account is new (within 30 days of the first deposit) (Paragraphs 1005.11(c)(1), 1005.11(c)(2)(i), 1005.11(c)(3)(i), 1005.11(c)(3)(ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).\\\", \\\"context\\\": \\\"Paragraph 1005.11(a)(1)(iv)\\\\n(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(ii)\\\\n(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(i)\\\\n(i) The applicable time is 20 business days in place of 10 business days under paragraphs (c)(1) and (2) of this section if the notice of error involves an electronic fund transfer to or from the account within 30 days after the first deposit to the account was made.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(2)(i)\\\\n(i) Provisionally credits the consumer's account in the amount of the alleged error (including interest where applicable) within 10 business days of receiving the error notice. If the financial institution has a reasonable basis for believing that an unauthorized electronic fund transfer has occurred and the institution has satisfied the requirements of \\\\u00a7 1005.6(a), the institution may withhold a maximum of $50 from the amount credited. An institution need not provisionally credit the consumer's account if:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(i)\\\\n(i) An unauthorized electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks how soon a bank must investigate an electronic fund transfer error notice. The context provides multiple relevant paragraphs from 1005.11, including timelines for investigation and provisional crediting. The response states that the bank must complete its investigation within 10 business days and provisionally credit the consumer's account within that time, which aligns with paragraph 1005.11(c)(2)(i). It also correctly mentions extensions to 45 calendar days, 90 days for certain transfers, and 20 business days for new accounts, referencing the correct paragraphs (1005.11(c)(3)(ii), 1005.11(c)(3)(i)). The response is accurate, complete, and directly grounded in the provided context without adding unrelated information. Therefore, it fully and correctly answers the question based on the context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly and accurately answers the user's question about the timeframe for a bank to investigate an electronic fund transfer error notice, including details on provisional credit and possible extensions with regulatory references.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1925,
+          "completion_tokens": 57,
+          "total_tokens": 1982,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"How soon must a bank investigate an electronic fund transfer error notice?\\\", \\\"response\\\": \\\"A bank must complete its investigation of an electronic fund transfer error notice within 10 business days of receiving the error notice and provisionally credit the consumer's account within that time (unless extending the time as allowed). If more time is needed, the bank may extend the investigation period to 45 calendar days, or 90 days if the error involves certain types of electronic transfers (e.g., point-of-sale or foreign-initiated transfers), or 20 business days when the account is new (within 30 days of the first deposit) (Paragraphs 1005.11(c)(1), 1005.11(c)(2)(i), 1005.11(c)(3)(i), 1005.11(c)(3)(ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly and accurately answers the user's question about the timeframe for a bank to investigate an electronic fund transfer error notice, including details on provisional credit and possible extensions with regulatory references.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q02",
+      "expected_paragraph_id": "1005.11(c)",
+      "expected_answer": "Report the results within three business days after completing the investigation.",
+      "generated_answer": "The bank must report the results of an electronic fund transfer error investigation to the consumer within three business days after completing the investigation. (Paragraph 1005.11(c)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11; also Paragraph 1005.11(c)(2)(iv))",
+      "expected_retrieved": false,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks when the bank must report the results after finishing an electronic fund transfer error investigation. The context paragraphs 1005.11(c)(1) and 1005.11(c)(2)(iv) clearly state that the financial institution must report the results to the consumer within three business days after completing its investigation. The response accurately reflects this requirement, citing paragraph 1005.11(c)(1) and referencing paragraph 1005.11(c)(2)(iv) as well. The response is precise, directly answers the question, and includes relevant citations from the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete based on the provided context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1911,
+          "completion_tokens": 166,
+          "total_tokens": 2077,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"After finishing an electronic fund transfer error investigation, when must the bank report its results?\\\", \\\"response\\\": \\\"The bank must report the results of an electronic fund transfer error investigation to the consumer within three business days after completing the investigation. (Paragraph 1005.11(c)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11; also Paragraph 1005.11(c)(2)(iv))\\\", \\\"context\\\": \\\"Paragraph 1005.11(c)(2)(iv)\\\\n(iv) Reports the results to the consumer within three business days after completing its investigation (including, if applicable, notice that a provisional credit has been made final).\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(1)\\\\n(c) Time limits and extent of investigation\\\\u2014(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(ii)\\\\n(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(iv)\\\\n(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(2)\\\\n(2) Forty-five day period. If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution does the following:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks when the bank must report the results after finishing an electronic fund transfer error investigation. The context paragraphs 1005.11(c)(1) and 1005.11(c)(2)(iv) clearly state that the financial institution must report the results to the consumer within three business days after completing its investigation. The response accurately reflects this requirement, citing paragraph 1005.11(c)(1) and referencing paragraph 1005.11(c)(2)(iv) as well. The response is precise, directly answers the question, and includes relevant citations from the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete based on the provided context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly answers the user's question by specifying the required timeframe for the bank to report the investigation results, citing the relevant regulation for accuracy and completeness.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1825,
+          "completion_tokens": 51,
+          "total_tokens": 1876,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"After finishing an electronic fund transfer error investigation, when must the bank report its results?\\\", \\\"response\\\": \\\"The bank must report the results of an electronic fund transfer error investigation to the consumer within three business days after completing the investigation. (Paragraph 1005.11(c)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11; also Paragraph 1005.11(c)(2)(iv))\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly answers the user's question by specifying the required timeframe for the bank to report the investigation results, citing the relevant regulation for accuracy and completeness.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q03",
+      "expected_paragraph_id": "1005.11(c)",
+      "expected_answer": "Correct the error within one business day after determining it occurred.",
+      "generated_answer": "After determining that an electronic fund transfer error occurred, the bank must correct the error within one business day. This is stated in paragraph 1005.11(c)(2)(iii) and reiterated in paragraph 1005.11(c)(1), which specifies the correction must occur within one business day after the error determination. \n\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11, paragraphs 1005.11(c)(2)(iii) and 1005.11(c)(1).",
+      "expected_retrieved": false,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks when the bank must correct an electronic fund transfer error after determining it occurred. The context provides multiple paragraphs from 1005.11, specifically 1005.11(c)(2)(iii) and 1005.11(c)(1), both stating that the correction must be made within one business day after determining the error. The response accurately cites these paragraphs and correctly states the timing requirement without adding unrelated or incorrect information. Therefore, the response is fully correct, complete, and grounded in the provided context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1869,
+          "completion_tokens": 132,
+          "total_tokens": 2001,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"After determining an electronic fund transfer error occurred, when must the bank correct it?\\\", \\\"response\\\": \\\"After determining that an electronic fund transfer error occurred, the bank must correct the error within one business day. This is stated in paragraph 1005.11(c)(2)(iii) and reiterated in paragraph 1005.11(c)(1), which specifies the correction must occur within one business day after the error determination. \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11, paragraphs 1005.11(c)(2)(iii) and 1005.11(c)(1).\\\", \\\"context\\\": \\\"Paragraph 1005.11(c)(2)(iii)\\\\n(iii) Corrects the error, if any, within one business day after determining that an error occurred; and\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(iv)\\\\n(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(1)\\\\n(c) Time limits and extent of investigation\\\\u2014(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(ii)\\\\n(ii) An incorrect electronic fund transfer to or from the consumer's account;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(i)\\\\n(i) An unauthorized electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks when the bank must correct an electronic fund transfer error after determining it occurred. The context provides multiple paragraphs from 1005.11, specifically 1005.11(c)(2)(iii) and 1005.11(c)(1), both stating that the correction must be made within one business day after determining the error. The response accurately cites these paragraphs and correctly states the timing requirement without adding unrelated or incorrect information. Therefore, the response is fully correct, complete, and grounded in the provided context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly answers the user's question by specifying the bank must correct the error within one business day after determining it, citing relevant regulatory paragraphs for accuracy and completeness.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1865,
+          "completion_tokens": 53,
+          "total_tokens": 1918,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"After determining an electronic fund transfer error occurred, when must the bank correct it?\\\", \\\"response\\\": \\\"After determining that an electronic fund transfer error occurred, the bank must correct the error within one business day. This is stated in paragraph 1005.11(c)(2)(iii) and reiterated in paragraph 1005.11(c)(1), which specifies the correction must occur within one business day after the error determination. \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11, paragraphs 1005.11(c)(2)(iii) and 1005.11(c)(1).\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly answers the user's question by specifying the bank must correct the error within one business day after determining it, citing relevant regulatory paragraphs for accuracy and completeness.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q04",
+      "expected_paragraph_id": "1005.11(c)(2)",
+      "expected_answer": "When the institution cannot complete its investigation within 10 business days and meets the conditions in paragraph (c)(2).",
+      "generated_answer": "The investigation period for an electronic fund transfer error can take up to 45 days if the financial institution is unable to complete its investigation within 10 business days and meets certain conditions, as stated in paragraph 1005.11(c)(2). However, the context also mentions a 90-day period in place of 45 days for certain cases, but the full details are not provided in the retrieved context. Thus, based on the provided context, a 45-day investigation period applies when the institution cannot complete the investigation within 10 business days and follows the required procedures (paragraph 1005.11(c)(2), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).",
+      "expected_retrieved": true,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks when an electronic fund transfer error investigation can take up to 45 days. The response correctly states that the investigation period can be up to 45 days if the financial institution cannot complete its investigation within 10 business days and meets certain conditions, referencing paragraph 1005.11(c)(2). The response also acknowledges the existence of a 90-day period mentioned in the context for certain cases but notes that full details are not provided. This shows the response is accurate and grounded in the provided context, addressing the query fully with relevant details without adding incorrect information. Therefore, the response is fully correct and complete based on the context given.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1936,
+          "completion_tokens": 157,
+          "total_tokens": 2093,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"When can an electronic fund transfer error investigation take up to 45 days?\\\", \\\"response\\\": \\\"The investigation period for an electronic fund transfer error can take up to 45 days if the financial institution is unable to complete its investigation within 10 business days and meets certain conditions, as stated in paragraph 1005.11(c)(2). However, the context also mentions a 90-day period in place of 45 days for certain cases, but the full details are not provided in the retrieved context. Thus, based on the provided context, a 45-day investigation period applies when the institution cannot complete the investigation within 10 business days and follows the required procedures (paragraph 1005.11(c)(2), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).\\\", \\\"context\\\": \\\"Paragraph 1005.11(c)(3)(ii)\\\\n(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(2)\\\\n(2) Forty-five day period. If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution does the following:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(i)\\\\n(i) The applicable time is 20 business days in place of 10 business days under paragraphs (c)(1) and (2) of this section if the notice of error involves an electronic fund transfer to or from the account within 30 days after the first deposit to the account was made.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(iv)\\\\n(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(a)(1)(i)\\\\n(i) An unauthorized electronic fund transfer;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks when an electronic fund transfer error investigation can take up to 45 days. The response correctly states that the investigation period can be up to 45 days if the financial institution cannot complete its investigation within 10 business days and meets certain conditions, referencing paragraph 1005.11(c)(2). The response also acknowledges the existence of a 90-day period mentioned in the context for certain cases but notes that full details are not provided. This shows the response is accurate and grounded in the provided context, addressing the query fully with relevant details without adding incorrect information. Therefore, the response is fully correct and complete based on the context given.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 4.0,
+        "relevance_score": 4.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly answers when an electronic fund transfer error investigation can take up to 45 days, citing the relevant regulation and conditions, though it notes some missing details about the 90-day period. It is accurate and sufficiently informative.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1899,
+          "completion_tokens": 67,
+          "total_tokens": 1966,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"When can an electronic fund transfer error investigation take up to 45 days?\\\", \\\"response\\\": \\\"The investigation period for an electronic fund transfer error can take up to 45 days if the financial institution is unable to complete its investigation within 10 business days and meets certain conditions, as stated in paragraph 1005.11(c)(2). However, the context also mentions a 90-day period in place of 45 days for certain cases, but the full details are not provided in the retrieved context. Thus, based on the provided context, a 45-day investigation period applies when the institution cannot complete the investigation within 10 business days and follows the required procedures (paragraph 1005.11(c)(2), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11).\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly answers when an electronic fund transfer error investigation can take up to 45 days, citing the relevant regulation and conditions, though it notes some missing details about the 90-day period. It is accurate and sufficiently informative.\\\",\\n  \\\"score\\\": 4,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q05",
+      "expected_paragraph_id": "1005.11(c)(3)(i)",
+      "expected_answer": "20 business days replace the ordinary 10 business days.",
+      "generated_answer": "For an electronic transfer occurring within 30 days after the first deposit to a new account, the applicable initial investigation period is 20 business days instead of the usual 10 business days. Additionally, if the institution cannot complete the investigation within 20 business days, it may extend the investigation period up to 90 days. \n\nThis is outlined in Paragraph 1005.11(c)(3)(i) and (ii), which state:\n- 20 business days applies for notices of error involving electronic transfers within 30 days of first deposit.\n- The investigation period can be extended to 90 days if necessary.\n\nReference: 12 CFR \u00a71005.11(c)(3)(i) and (ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+      "expected_retrieved": true,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks about the initial investigation period for an electronic transfer within 30 days of the first deposit to a new account. The context states in paragraph 1005.11(c)(3)(i) that the applicable time is 20 business days instead of 10 business days for such transfers. The response correctly identifies this 20 business day period as the initial investigation period. It also correctly notes that if the investigation cannot be completed within 20 business days, the period may be extended to 90 days, referencing paragraph 1005.11(c)(3)(ii). The response accurately cites the relevant paragraphs and provides a complete and precise answer based on the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 2039,
+          "completion_tokens": 178,
+          "total_tokens": 2217,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"What initial investigation period applies to an electronic transfer within 30 days of the first deposit to a new account?\\\", \\\"response\\\": \\\"For an electronic transfer occurring within 30 days after the first deposit to a new account, the applicable initial investigation period is 20 business days instead of the usual 10 business days. Additionally, if the institution cannot complete the investigation within 20 business days, it may extend the investigation period up to 90 days. \\\\n\\\\nThis is outlined in Paragraph 1005.11(c)(3)(i) and (ii), which state:\\\\n- 20 business days applies for notices of error involving electronic transfers within 30 days of first deposit.\\\\n- The investigation period can be extended to 90 days if necessary.\\\\n\\\\nReference: 12 CFR \\\\u00a71005.11(c)(3)(i) and (ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\", \\\"context\\\": \\\"Paragraph 1005.11(c)(3)(ii)(C)\\\\n(C) Occurred within 30 days after the first deposit to the account was made.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(i)\\\\n(i) The applicable time is 20 business days in place of 10 business days under paragraphs (c)(1) and (2) of this section if the notice of error involves an electronic fund transfer to or from the account within 30 days after the first deposit to the account was made.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(2)\\\\n(2) Forty-five day period. If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution does the following:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(3)(ii)\\\\n(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\\n\\\\nParagraph 1005.11(c)(1)\\\\n(c) Time limits and extent of investigation\\\\u2014(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks about the initial investigation period for an electronic transfer within 30 days of the first deposit to a new account. The context states in paragraph 1005.11(c)(3)(i) that the applicable time is 20 business days instead of 10 business days for such transfers. The response correctly identifies this 20 business day period as the initial investigation period. It also correctly notes that if the investigation cannot be completed within 20 business days, the period may be extended to 90 days, referencing paragraph 1005.11(c)(3)(ii). The response accurately cites the relevant paragraphs and provides a complete and precise answer based on the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly and accurately answers the user's question about the initial investigation period for electronic transfers within 30 days of the first deposit, citing specific regulatory references and explaining both the standard and extended timeframes.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1924,
+          "completion_tokens": 61,
+          "total_tokens": 1985,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"What initial investigation period applies to an electronic transfer within 30 days of the first deposit to a new account?\\\", \\\"response\\\": \\\"For an electronic transfer occurring within 30 days after the first deposit to a new account, the applicable initial investigation period is 20 business days instead of the usual 10 business days. Additionally, if the institution cannot complete the investigation within 20 business days, it may extend the investigation period up to 90 days. \\\\n\\\\nThis is outlined in Paragraph 1005.11(c)(3)(i) and (ii), which state:\\\\n- 20 business days applies for notices of error involving electronic transfers within 30 days of first deposit.\\\\n- The investigation period can be extended to 90 days if necessary.\\\\n\\\\nReference: 12 CFR \\\\u00a71005.11(c)(3)(i) and (ii), https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly and accurately answers the user's question about the initial investigation period for electronic transfers within 30 days of the first deposit, citing specific regulatory references and explaining both the standard and extended timeframes.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q06",
+      "expected_paragraph_id": "1026.13(a)(1)",
+      "expected_answer": "Yes. A statement charge not made by the consumer or an authorized person is a billing error.",
+      "generated_answer": "The retrieved context does not explicitly define whether a credit card statement charge made by someone without authority qualifies as a billing error. It provides references to billing error notices, procedures for handling billing errors, and requirements for investigation but does not specify unauthorized charges as billing errors.\n\nTherefore, based on the provided context, no conclusive answer can be given. \n\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13",
+      "expected_retrieved": false,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks if a credit card statement charge made by someone without authority can be considered a billing error. The provided context includes definitions and procedures related to billing errors but does not explicitly state whether unauthorized charges qualify as billing errors. The response accurately reflects this by stating that the context does not explicitly define unauthorized charges as billing errors and that no conclusive answer can be given based on the provided context. The response is relevant, accurate, and does not introduce unsupported information. Therefore, it is a fully correct and complete response given the limitations of the context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1866,
+          "completion_tokens": 137,
+          "total_tokens": 2003,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"Can a credit card statement charge made by someone without authority be a billing error?\\\", \\\"response\\\": \\\"The retrieved context does not explicitly define whether a credit card statement charge made by someone without authority qualifies as a billing error. It provides references to billing error notices, procedures for handling billing errors, and requirements for investigation but does not specify unauthorized charges as billing errors.\\\\n\\\\nTherefore, based on the provided context, no conclusive answer can be given. \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\", \\\"context\\\": \\\"Paragraph 1026.13(f)(3)\\\\n(3) If a different billing error occurred, correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)\\\\n(b) Billing error notice. A billing error notice is a written notice from a consumer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)(1)\\\\n(1) Is received by a creditor at the address disclosed under \\\\u00a7 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(f)\\\\n(f) Procedures if different billing error or no billing error occurred. If, after conducting a reasonable investigation, a creditor determines that no billing error occurred or that a different billing error occurred from that asserted, the creditor shall within the time limits in paragraph (c)(2) of this section:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(a)\\\\n(a) Definition of billing error. For purposes of this section, the term billing error means:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks if a credit card statement charge made by someone without authority can be considered a billing error. The provided context includes definitions and procedures related to billing errors but does not explicitly state whether unauthorized charges qualify as billing errors. The response accurately reflects this by stating that the context does not explicitly define unauthorized charges as billing errors and that no conclusive answer can be given based on the provided context. The response is relevant, accurate, and does not introduce unsupported information. Therefore, it is a fully correct and complete response given the limitations of the context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 4.0,
+        "relevance_score": 4.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly addresses the user's question by explaining that the provided context does not explicitly classify unauthorized charges as billing errors, thus giving a clear and relevant answer based on the source.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1846,
+          "completion_tokens": 56,
+          "total_tokens": 1902,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"Can a credit card statement charge made by someone without authority be a billing error?\\\", \\\"response\\\": \\\"The retrieved context does not explicitly define whether a credit card statement charge made by someone without authority qualifies as a billing error. It provides references to billing error notices, procedures for handling billing errors, and requirements for investigation but does not specify unauthorized charges as billing errors.\\\\n\\\\nTherefore, based on the provided context, no conclusive answer can be given. \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly addresses the user's question by explaining that the provided context does not explicitly classify unauthorized charges as billing errors, thus giving a clear and relevant answer based on the source.\\\",\\n  \\\"score\\\": 4,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q07",
+      "expected_paragraph_id": "1026.13(a)(4)",
+      "expected_answer": "Yes. A creditor failing to credit a payment or other credit properly is a billing error.",
+      "generated_answer": "Yes, a failure to properly credit a payment or other credit issued to the consumer's account is considered a credit card billing error. This is explicitly stated as a type of billing error reflected on a periodic statement (Paragraph 1026.13(a)(4), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).",
+      "expected_retrieved": true,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks if a failure to credit a payment properly can be considered a credit card billing error. The response states that it is indeed considered a billing error and cites Paragraph 1026.13(a)(4) from the provided context, which explicitly defines a failure to properly credit a payment or other credit issued to the consumer's account as a billing error. The response directly addresses the query with accurate information fully supported by the context without adding unrelated or incorrect details. Therefore, the response is fully correct and complete based on the context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1909,
+          "completion_tokens": 134,
+          "total_tokens": 2043,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"Can a failure to credit a payment properly be a credit card billing error?\\\", \\\"response\\\": \\\"Yes, a failure to properly credit a payment or other credit issued to the consumer's account is considered a credit card billing error. This is explicitly stated as a type of billing error reflected on a periodic statement (Paragraph 1026.13(a)(4), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).\\\", \\\"context\\\": \\\"Paragraph 1026.13(f)(3)\\\\n(3) If a different billing error occurred, correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(a)(4)\\\\n(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(e)(1)\\\\n(1) Correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable; and\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(d)(1)\\\\n(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(a)\\\\n(a) Definition of billing error. For purposes of this section, the term billing error means:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks if a failure to credit a payment properly can be considered a credit card billing error. The response states that it is indeed considered a billing error and cites Paragraph 1026.13(a)(4) from the provided context, which explicitly defines a failure to properly credit a payment or other credit issued to the consumer's account as a billing error. The response directly addresses the query with accurate information fully supported by the context without adding unrelated or incorrect details. Therefore, the response is fully correct and complete based on the context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly answers the user's question by confirming that failure to credit a payment is a billing error and cites the specific regulatory source, providing accurate and sufficient information.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1826,
+          "completion_tokens": 53,
+          "total_tokens": 1879,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"Can a failure to credit a payment properly be a credit card billing error?\\\", \\\"response\\\": \\\"Yes, a failure to properly credit a payment or other credit issued to the consumer's account is considered a credit card billing error. This is explicitly stated as a type of billing error reflected on a periodic statement (Paragraph 1026.13(a)(4), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly answers the user's question by confirming that failure to credit a payment is a billing error and cites the specific regulatory source, providing accurate and sufficient information.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q08",
+      "expected_paragraph_id": "1026.13(b)(1)",
+      "expected_answer": "The creditor must receive the notice at the disclosed address no later than 60 days after transmitting the first statement reflecting the error.",
+      "generated_answer": "A consumer must send a qualifying credit card billing error notice to the creditor no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error (Paragraph 1026.13(b)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).",
+      "expected_retrieved": true,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks how long a consumer has to send a qualifying credit card billing error notice after the first statement showing the error. The context paragraph 1026.13(b)(1) clearly states that the notice must be received by the creditor no later than 60 days after the creditor transmitted the first periodic statement reflecting the alleged billing error. The response directly quotes this information accurately and cites the exact paragraph and source. There is no extraneous or incorrect information, and the response fully addresses the question based on the provided context.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1991,
+          "completion_tokens": 132,
+          "total_tokens": 2123,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"How long does a consumer have to send a qualifying credit card billing error notice after the first statement showing it?\\\", \\\"response\\\": \\\"A consumer must send a qualifying credit card billing error notice to the creditor no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error (Paragraph 1026.13(b)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).\\\", \\\"context\\\": \\\"Paragraph 1026.13(b)(1)\\\\n(1) Is received by a creditor at the address disclosed under \\\\u00a7 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)\\\\n(b) Billing error notice. A billing error notice is a written notice from a consumer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(c)(2)\\\\n(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(c)(1)\\\\n(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(d)(1)\\\\n(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks how long a consumer has to send a qualifying credit card billing error notice after the first statement showing the error. The context paragraph 1026.13(b)(1) clearly states that the notice must be received by the creditor no later than 60 days after the creditor transmitted the first periodic statement reflecting the alleged billing error. The response directly quotes this information accurately and cites the exact paragraph and source. There is no extraneous or incorrect information, and the response fully addresses the question based on the provided context.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly and accurately answers the user's question by specifying the 60-day deadline for sending a qualifying credit card billing error notice, including a precise legal reference for verification.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1826,
+          "completion_tokens": 55,
+          "total_tokens": 1881,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"How long does a consumer have to send a qualifying credit card billing error notice after the first statement showing it?\\\", \\\"response\\\": \\\"A consumer must send a qualifying credit card billing error notice to the creditor no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error (Paragraph 1026.13(b)(1), https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13).\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly and accurately answers the user's question by specifying the 60-day deadline for sending a qualifying credit card billing error notice, including a precise legal reference for verification.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q09",
+      "expected_paragraph_id": "1026.13(c)",
+      "expected_answer": "Within 30 days of receiving the notice, unless the creditor completed the applicable resolution procedures within that period.",
+      "generated_answer": "A creditor must mail or deliver written acknowledgment to the consumer within 30 days of receiving a qualifying credit card billing error notice, unless the creditor has already complied with the appropriate resolution procedures within that 30-day period (12 CFR 1026.13(c)(1)). \n\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13, Paragraph 1026.13(c)(1)",
+      "expected_retrieved": false,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks when a creditor must acknowledge a qualifying credit card billing error notice. The response states that the creditor must mail or deliver written acknowledgment within 30 days of receiving the notice, unless the creditor has already complied with the appropriate resolution procedures within that 30-day period. This matches exactly with the information in Paragraph 1026.13(c)(1) of the provided context, which specifies the 30-day acknowledgment requirement and the exception if resolution procedures have been completed. The response is accurate, directly addresses the query, and cites the relevant paragraph from the context. Therefore, the response is fully correct and complete based on the context provided.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1988,
+          "completion_tokens": 156,
+          "total_tokens": 2144,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"When must a creditor acknowledge a qualifying credit card billing error notice?\\\", \\\"response\\\": \\\"A creditor must mail or deliver written acknowledgment to the consumer within 30 days of receiving a qualifying credit card billing error notice, unless the creditor has already complied with the appropriate resolution procedures within that 30-day period (12 CFR 1026.13(c)(1)). \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13, Paragraph 1026.13(c)(1)\\\", \\\"context\\\": \\\"Paragraph 1026.13(c)(2)\\\\n(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(c)(1)\\\\n(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)\\\\n(b) Billing error notice. A billing error notice is a written notice from a consumer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(e)\\\\n(e) Procedures if billing error occurred as asserted. If a creditor determines that a billing error occurred as asserted, it shall within the time limits in paragraph (c)(2) of this section:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(d)(1)\\\\n(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks when a creditor must acknowledge a qualifying credit card billing error notice. The response states that the creditor must mail or deliver written acknowledgment within 30 days of receiving the notice, unless the creditor has already complied with the appropriate resolution procedures within that 30-day period. This matches exactly with the information in Paragraph 1026.13(c)(1) of the provided context, which specifies the 30-day acknowledgment requirement and the exception if resolution procedures have been completed. The response is accurate, directly addresses the query, and cites the relevant paragraph from the context. Therefore, the response is fully correct and complete based on the context provided.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly and accurately answers the user's question by specifying the 30-day timeframe for creditor acknowledgment of a qualifying credit card billing error notice, citing the relevant regulation for clarity and authority.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1839,
+          "completion_tokens": 58,
+          "total_tokens": 1897,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"When must a creditor acknowledge a qualifying credit card billing error notice?\\\", \\\"response\\\": \\\"A creditor must mail or deliver written acknowledgment to the consumer within 30 days of receiving a qualifying credit card billing error notice, unless the creditor has already complied with the appropriate resolution procedures within that 30-day period (12 CFR 1026.13(c)(1)). \\\\n\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13, Paragraph 1026.13(c)(1)\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly and accurately answers the user's question by specifying the 30-day timeframe for creditor acknowledgment of a qualifying credit card billing error notice, citing the relevant regulation for clarity and authority.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "expected_paragraph_id": "1026.13(c)(2)",
+      "expected_answer": "Within two complete billing cycles, and in no event later than 90 days after receipt.",
+      "generated_answer": "The outer resolution period for a qualifying credit card billing error notice is within 2 complete billing cycles, but in no event later than 90 days after receiving the billing error notice. (Paragraph 1026.13(c)(2), source: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13)",
+      "expected_retrieved": true,
+      "groundedness": {
+        "groundedness": 5.0,
+        "groundedness_score": 5.0,
+        "groundedness_passed": true,
+        "groundedness_result": "pass",
+        "groundedness_reason": "Let's think step by step: The query asks for the outer resolution period for a qualifying credit card billing error notice. The response states that the outer resolution period is within 2 complete billing cycles but no later than 90 days after receiving the billing error notice. This matches exactly with the information provided in Paragraph 1026.13(c)(2) of the context. The response is accurate, directly addresses the question, and includes all relevant details from the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete.",
+        "groundedness_status": "completed",
+        "groundedness_threshold": 3,
+        "groundedness_properties": {
+          "prompt_tokens": 1988,
+          "completion_tokens": 130,
+          "total_tokens": 2118,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"What is the outer resolution period for a qualifying credit card billing error notice?\\\", \\\"response\\\": \\\"The outer resolution period for a qualifying credit card billing error notice is within 2 complete billing cycles, but in no event later than 90 days after receiving the billing error notice. (Paragraph 1026.13(c)(2), source: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13)\\\", \\\"context\\\": \\\"Paragraph 1026.13(c)(1)\\\\n(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(c)(2)\\\\n(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)\\\\n(b) Billing error notice. A billing error notice is a written notice from a consumer that:\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(b)(1)\\\\n(1) Is received by a creditor at the address disclosed under \\\\u00a7 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\\n\\\\nParagraph 1026.13(d)(1)\\\\n(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.\\\\nSource: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"Let's think step by step: The query asks for the outer resolution period for a qualifying credit card billing error notice. The response states that the outer resolution period is within 2 complete billing cycles but no later than 90 days after receiving the billing error notice. This matches exactly with the information provided in Paragraph 1026.13(c)(2) of the context. The response is accurate, directly addresses the question, and includes all relevant details from the context without adding unrelated or incorrect information. Therefore, the response is fully correct and complete.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      },
+      "relevance": {
+        "relevance": 5.0,
+        "relevance_score": 5.0,
+        "relevance_passed": true,
+        "relevance_result": "pass",
+        "relevance_reason": "The response directly and accurately answers the user's question by specifying the exact outer resolution period for a qualifying credit card billing error notice, including a regulatory citation for reference.",
+        "relevance_status": "completed",
+        "relevance_threshold": 3,
+        "relevance_properties": {
+          "prompt_tokens": 1823,
+          "completion_tokens": 53,
+          "total_tokens": 1876,
+          "finish_reason": "stop",
+          "model": "gpt-4.1-mini-2025-04-14",
+          "sample_input": "[{\"role\": \"user\", \"content\": \"{\\\"query\\\": \\\"What is the outer resolution period for a qualifying credit card billing error notice?\\\", \\\"response\\\": \\\"The outer resolution period for a qualifying credit card billing error notice is within 2 complete billing cycles, but in no event later than 90 days after receiving the billing error notice. (Paragraph 1026.13(c)(2), source: https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.13)\\\"}\"}]",
+          "sample_output": "[{\"role\": \"assistant\", \"content\": \"{\\n  \\\"reason\\\": \\\"The response directly and accurately answers the user's question by specifying the exact outer resolution period for a qualifying credit card billing error notice, including a regulatory citation for reference.\\\",\\n  \\\"score\\\": 5,\\n  \\\"status\\\": \\\"completed\\\"\\n}\"}]"
+        }
+      }
+    }
+  ]
+}

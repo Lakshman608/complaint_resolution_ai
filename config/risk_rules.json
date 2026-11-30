@@ -1,0 +1,18 @@
+{
+  "high_risk_indicators": [
+    "unauthorized_transaction",
+    "fraud",
+    "identity_theft",
+    "account_takeover",
+    "unauthorized_eft"
+  ],
+  "high_risk_terms": [
+    "unauthorized",
+    "fraud",
+    "identity theft",
+    "account takeover",
+    "stolen",
+    "scam"
+  ],
+  "uncertain_requires_specialist_review": true
+}

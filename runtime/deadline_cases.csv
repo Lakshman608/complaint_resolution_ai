@@ -1,0 +1,6 @@
+case_id,rule_id,error_reported_date,transaction_type,is_new_account,notice_requirements_confirmed,covered_eft_confirmed,first_deposit_date,transfer_date,expected_status,expected_due_date,expected_days_counted,expected_weekends_skipped,expected_holidays_skipped
+ordinary_eft,1005.11(c)(1),2026-03-02,electronic_transfer,false,true,true,,,Success,2026-03-16,10,4,
+weekend_eft,1005.11(c)(1),2026-03-06,electronic_transfer,false,true,true,,,Success,2026-03-20,10,4,
+thanksgiving_eft,1005.11(c)(1),2026-11-23,electronic_transfer,false,true,true,,,Success,2026-12-08,10,4,2026-11-26
+new_account_eft,1005.11(c)(3)(i),2026-03-02,electronic_transfer,true,true,true,2026-02-20,2026-02-25,Success,2026-03-30,20,8,
+missing_notice_date,1005.11(c)(1),,electronic_transfer,false,true,true,,,Needs Specialist Review,,0,0,
